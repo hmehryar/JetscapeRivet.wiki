@@ -1,7 +1,7 @@
 
-#How to use JETSCAPE for making Rivet Analysis
+# How to use JETSCAPE for making Rivet Analysis
 
-#How to do Rivet Analysis by Jetscape HepMC output
+# How to do Rivet Analysis by Jetscape HepMC output
 ### This instruction assumes you have a jetscape version on a running last version of jetscape container 
 ### For doing Rivet analysis you'll need to install Rivet in the jetscape container
 1. Start docker container normally: docker start -ai myJetScapeBeta
