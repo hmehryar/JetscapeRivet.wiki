@@ -1,5 +1,5 @@
 
-# How to use JETSCAPE for making Rivet Analysis
+#How to use JETSCAPE for making Rivet Analysis
 
 #How to do Rivet Analysis by Jetscape HepMC output
 ### This instruction assumes you have a jetscape version on a running last version of jetscape container 
