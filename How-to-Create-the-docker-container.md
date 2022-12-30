@@ -14,10 +14,22 @@ Make sure you can open the docker container:
 
 Now that the docker container is working, rivet and it's dependencies must be installed within myJetscapeBeta. The following instructions should install all necessary programs and their dependencies. 
 
-**With the myJetscapeBeta container running in one terminal, open a new terminal and exec into the running container for sudo-access.**
+**With the myJetscapeBeta container running in one terminal, open a new terminal and exec into the running container for sudo-access. All these instructions must be excivuted in the new terminal.**
 
+* In the new terminal run `docker exec -it -u 0 myJetscapeBeta bash`. **If you do not see `root@a57eebac1799:~#` then you do not have root privilege and therefore cannot apt-get packages.**
 
+Run the following commands in the exec shell:
+* `apt-get update`
+* `apt-get install python-dev`
+* `wget https://gitlab.com/hepcedar/rivetbootstrap/raw/3.1.6/rivet-bootstrap`
+* `chmod +x rivet-bootstrap`
+* `./rivet-bootstrap` **This will take ~30 minutes. Please read the following paragraph before executing this line**
 
+This will create an executable `rivet-bootstrap` that will install and build rivet into `$PWD/local` whenever executed:
+'./rivet-bootstrap'. If you wish to install rivet in another directory run add the following line, for example to install to ~/software/rivet:
+`INSTALL_PREFIX=$HOME/software/rivet MAKE="make -j8" ./rivet-bootstrap`. For more information on installing and building rivet see the installation documentation, https://gitlab.com/hepcedar/rivet/-/blob/release-3-1-x/doc/tutorials/installation.md. 
+
+**Now that rivet ha**
 
 
  
