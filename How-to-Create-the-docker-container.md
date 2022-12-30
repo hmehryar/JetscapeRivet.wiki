@@ -32,8 +32,8 @@ This will create an executable `rivet-bootstrap` that will install and build riv
 **Now that rivet has been installed, if you want to make plots later latex needs to be added to the docker container**
 To add latex run the following commands within the root-privileged docker container:
 
-*`apt-get update`
-*`apt-get install texlive-full`
+* `apt-get update`
+* `apt-get install texlive-full`
 
 
  
