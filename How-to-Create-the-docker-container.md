@@ -28,8 +28,12 @@ Run the following commands in the exec shell:
 This will create an executable `rivet-bootstrap` that will install and build rivet into `$PWD/local` whenever executed:
 './rivet-bootstrap'. If you wish to install rivet in another directory run add the following line, for example to install to ~/software/rivet:
 `INSTALL_PREFIX=$HOME/software/rivet MAKE="make -j8" ./rivet-bootstrap`. For more information on installing and building rivet see the installation documentation, https://gitlab.com/hepcedar/rivet/-/blob/release-3-1-x/doc/tutorials/installation.md. 
+**Optional**
+**Now that rivet has been installed, if you want to make plots later latex needs to be added to the docker container**
+To add latex run the following commands within the root-privileged docker container:
 
-**Now that rivet ha**
+*`apt-get update`
+*`apt-get install texlive-full`
 
 
  
