@@ -14,7 +14,9 @@ Make sure you can open the docker container:
 
 Now that the docker container is working, rivet and it's dependencies must be installed within myJetscapeBeta. The following instructions should install all necessary programs and their dependencies. 
 
-**With the myJetscapeBeta container running in one terminal, open a new terminal and exec into the running container for sudo-access**
+**With the myJetscapeBeta container running in one terminal, open a new terminal and exec into the running container for sudo-access.**
+
+
 
 
 
