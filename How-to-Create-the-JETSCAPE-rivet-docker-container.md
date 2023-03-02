@@ -1,6 +1,6 @@
-The default docker container for JETSCAPE does not have all the required dependencies to run rivet and make plots. This documentation demonstrates how to create the docker container, install rivet and its dependencies within the JETSCAPE docker container. If you do not already have docker installed and yourself added as a 'jetscape-user' than please refer to the set-up tutorial from the JETSCAPE summer school 2022: https://github.com/JETSCAPE/SummerSchool2022.
+The default docker container for JETSCAPE does not have all the required dependencies to run rivet and make plots. This documentation demonstrates how to create/run the JETSCAPE docker container and install rivet and its dependencies within the JETSCAPE docker container. If you do not already have docker installed and yourself added as a 'jetscape-user' then please refer to the set-up tutorial from the JETSCAPE summer school 2022: https://github.com/JETSCAPE/SummerSchool2022.
 
-**The remaining documentation will assume you've named your container myJetscapeBeta. If this is note the case, please replace myJetscapeBeta with your selected name.**
+**The remaining documentation will assume you've named your container myJetscapeBeta. If this is not the case, please replace myJetscapeBeta with your selected name, or keep in mind to replace your custom docker name with myJetscapeBeta in the entire tutorial.**
 
 Once you've set up docker you need to initialize the following JETSCAPE container:
 
